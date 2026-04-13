@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: "DM Sans", system-ui, sans-serif;
+  background-color: #fdf7f2;
+  background-image:
+    radial-gradient(circle at 10px 8px, rgba(228, 145, 175, 0.34) 3.4px, transparent 4px),
+    radial-gradient(circle at 4px 16px, rgba(228, 145, 175, 0.34) 2.4px, transparent 3px),
+    radial-gradient(circle at 16px 16px, rgba(228, 145, 175, 0.34) 2.4px, transparent 3px),
+    radial-gradient(circle at 10px 21px, rgba(228, 145, 175, 0.34) 5.2px, transparent 5.9px),
+    radial-gradient(circle at 34px 26px, rgba(187, 145, 243, 0.28) 3.4px, transparent 4px),
+    radial-gradient(circle at 28px 34px, rgba(187, 145, 243, 0.28) 2.4px, transparent 3px),
+    radial-gradient(circle at 40px 34px, rgba(187, 145, 243, 0.28) 2.4px, transparent 3px),
+    radial-gradient(circle at 34px 39px, rgba(187, 145, 243, 0.28) 5.2px, transparent 5.9px),
+    radial-gradient(circle at 56px 10px, rgba(228, 145, 175, 0.26) 3px, transparent 3.6px),
+    radial-gradient(circle at 50px 18px, rgba(228, 145, 175, 0.26) 2.2px, transparent 2.8px),
+    radial-gradient(circle at 62px 18px, rgba(228, 145, 175, 0.26) 2.2px, transparent 2.8px),
+    radial-gradient(circle at 56px 22px, rgba(228, 145, 175, 0.26) 4.8px, transparent 5.4px),
+    linear-gradient(180deg, #fffaf6 0%, #fdf4ec 100%);
+  background-size:
+    64px 64px, 64px 64px, 64px 64px, 64px 64px,
+    64px 64px, 64px 64px, 64px 64px, 64px 64px,
+    64px 64px, 64px 64px, 64px 64px, 64px 64px,
+    100% 100%;
+  color: #8b5e3c;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Playfair Display", "Times New Roman", serif;
+  letter-spacing: 0.01em;
+}
+
+@keyframes cat-nudge {
+  0% {
+    transform: translateX(0) rotate(0deg);
+  }
+  20% {
+    transform: translateX(-2px) rotate(-2deg);
+  }
+  40% {
+    transform: translateX(2px) rotate(2deg);
+  }
+  60% {
+    transform: translateX(-1px) rotate(-1deg);
+  }
+  80% {
+    transform: translateX(1px) rotate(1deg);
+  }
+  100% {
+    transform: translateX(0) rotate(0deg);
+  }
+}
+
+.animate-cat-nudge {
+  animation: cat-nudge 320ms ease-in-out;
+  transform-origin: center bottom;
+}

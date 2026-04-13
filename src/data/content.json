@@ -1,0 +1,55 @@
+{
+  "profile": {
+    "name": "万欣萍",
+    "title": "创作者 · 设计与叙事",
+    "bio": "你好，这是我的小房间。墙上的便利贴是简历速览，电脑里是作品，书包里装着走过的路。欢迎随便点点看。",
+    "resumePdfUrl": "/resume.pdf",
+    "highlights": ["交互与视觉设计", "AI 影像实验", "平面插画"]
+  },
+  "works": [
+    {
+      "id": "w1",
+      "title": "AI 视频短片 · 样例",
+      "type": "video",
+      "url": "https://www.w3schools.com/html/mov_bbb.mp4",
+      "description": "将占位视频替换为你的项目链接或嵌入。"
+    },
+    {
+      "id": "w2",
+      "title": "插画系列 · 样例",
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=800&q=80",
+      "description": "可改为本地 /public 下的图片路径。"
+    },
+    {
+      "id": "w3",
+      "title": "更多作品",
+      "type": "link",
+      "url": "https://example.com",
+      "description": "外链磁贴示例。"
+    }
+  ],
+  "experiences": [
+    {
+      "id": "e1",
+      "title": "设计实习",
+      "org": "某工作室",
+      "period": "2024 — 2025",
+      "description": "参与产品视觉与动效，负责组件规范与插画资产。",
+      "tags": ["UI", "动效"]
+    },
+    {
+      "id": "e2",
+      "title": "校园项目",
+      "org": "课程 / 社团",
+      "period": "2023 — 2024",
+      "description": "叙事向互动网页与短片策划，强调情绪节奏与留白。",
+      "tags": ["叙事", "前端"]
+    }
+  ],
+  "bubbles": {
+    "memo": "这是简历便利贴，要不要看看？",
+    "pc": "电脑里是我整理的作品集～",
+    "backpack": "书包里是经历和项目卡片！"
+  }
+}
